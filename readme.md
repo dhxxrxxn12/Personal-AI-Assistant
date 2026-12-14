@@ -1,6 +1,12 @@
 # ⚙️ MARK LIII (53)
 ### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
 
+> **Maintained fork by [dhxxrxxn12](https://github.com/dhxxrxxn12).**
+> This repository is a working fork of MARK LIII with deployment assets
+> (`DEPLOYMENT.md`, `render.yaml`, `Dockerfile`, `docs/`), cloud
+> requirements, and ongoing development. Upstream credit: FatihMakes.
+> See `DEPLOYMENT.md` for hosting notes.
+
 > 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/@FatihMakes)**
 
 A real-time voice AI that can hear, see, understand, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.
